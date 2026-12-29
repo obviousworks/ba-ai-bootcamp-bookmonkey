@@ -1,7 +1,7 @@
 # Demo-Projekt für das BA AI Bootcamp
 
-> [!CAUTION]
-> **Absichtlich unsichere Übungssoftware. Nur lokal und mit fiktiven Daten verwenden. Keine echten Passwörter oder Zugangsdaten eingeben. Niemals ins Internet oder in ein gemeinsam erreichbares Netzwerk stellen.**
+> [!NOTE]
+> **Übungsprojekt für den eigenen Rechner.** Arbeitet mit den mitgelieferten Testdaten und gebt keine echten Passwörter ein. Die App ist zum Üben gedacht, nicht für den Betrieb im Internet oder in einem gemeinsamen Netzwerk.
 
 BookMonkey ist eine erfundene Firmenbibliothek mit Buchshop. Der Code ist über Jahre gewachsen und enthält Altlasten, Fehler und Sicherheitslücken. Genau damit arbeitet ihr im Bootcamp.
 
