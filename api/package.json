@@ -1,0 +1,23 @@
+{
+  "name": "bookmonkey-api",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  },
+  "main": "server.js",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "dev": "node --disable-warning=ExperimentalWarning --watch server.js",
+    "db:reset": "node --disable-warning=ExperimentalWarning scripts/reset-db.js",
+    "test": "node --disable-warning=ExperimentalWarning --test \"test/*.test.js\"",
+    "import:csv": "node --disable-warning=ExperimentalWarning scripts/import-legacy-csv.js",
+    "import:copies": "node --disable-warning=ExperimentalWarning scripts/import-copies-csv.js",
+    "smoke": "node scripts/smoke.js"
+  },
+  "dependencies": {
+    "bcryptjs": "3.0.3",
+    "express": "4.22.3",
+    "zod": "4.6.7"
+  }
+}

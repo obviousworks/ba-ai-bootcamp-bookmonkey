@@ -1,0 +1,46 @@
+BookMonkey
+Copyright (c) 2021 BookMonkey contributors
+
+This repository is a modified copy of bookmonkey-legacy
+(https://github.com/andrekovac/bookmonkey-legacy, commit
+90059eaef8155f532f786f1c1e223084c8ef639b), MIT License, see LICENSE.
+It was prepared by Obvious Works as a local training project. The changes
+are listed in docs/sicherheitsluecken.md and in this file.
+
+This product includes book catalogue data (titles, authors, ISBNs, prices and
+series links) from bookmonkey-api (api/seed/books.json), MIT License,
+Copyright (c) workshops.de.
+
+The cover images (api/seed/covers/) and the book descriptions ("abstract" in
+api/seed/books.json) of the original projects are not included. They were
+replaced in December 2026 by simple graphics and new texts made for this
+training project. The covers are not the covers of the published books.
+
+Book titles, author names and publisher names belong to their respective
+owners and are only used to identify the books. There is no connection to the
+authors or publishers.
+
+----------------------------------------------------------------------
+bookmonkey-api license:
+
+MIT License
+
+Copyright (c) 2025 workshops.de
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

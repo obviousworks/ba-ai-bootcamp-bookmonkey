@@ -1,0 +1,20 @@
+{
+  "name": "bookmonkey",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  },
+  "description": "BookMonkey book shop catalogue",
+  "workspaces": [
+    "api",
+    "web"
+  ],
+  "scripts": {
+    "dev:api": "npm run dev -w api",
+    "dev:web": "npm run dev -w web",
+    "db:reset": "npm run db:reset -w api",
+    "test": "npm test -w api",
+    "lint": "node scripts/lint.js"
+  }
+}
