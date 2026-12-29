@@ -5,6 +5,8 @@
 
 BookMonkey ist eine erfundene Firmenbibliothek mit Buchshop. Der Code ist über Jahre gewachsen und enthält Altlasten, Fehler und Sicherheitslücken. Genau damit arbeitet ihr im Bootcamp.
 
+Das Projekt ist eine bearbeitete Kopie von [bookmonkey-legacy](https://github.com/andrekovac/bookmonkey-legacy) von André Kovac (MIT-Lizenz). Was geändert wurde und woher die Buchdaten stammen, steht in [`NOTICE`](NOTICE).
+
 ## Lokal starten
 
 Ihr braucht Node.js 24 oder neuer, sonst nichts: keinen Datenbankserver, kein Docker. Prüft zuerst die Version:
